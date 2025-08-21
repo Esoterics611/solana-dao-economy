@@ -1,0 +1,26 @@
+[workspace]
+members = [
+  "programs/dao_hub",
+  "programs/rewards"
+]
+
+[features]
+seeds = true
+skip-lint = false
+
+[provider]
+cluster = "Localnet"
+wallet = "~/.config/solana/id.json"
+
+[programs.localnet]
+dao_hub = "9sWQiFpaF17jaYuJUatKrHW6AdYYmaL6YgGeb2AbxWkW"
+rewards = "7tEsRbETD81938geqEWeNWU5tnPo483DgjRahNTyQh8i"
+
+[scripts]
+test = "ts-mocha -p tsconfig.json -t 1000000 tests/**/*.ts"
+
+[test.validator]
+
+[toolchain]
+anchor_version = "0.31.1"
+solana_version = "2.3.0"
