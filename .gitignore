@@ -55,4 +55,13 @@ Desktop.ini
 .env
 .env.*
 *.local
-.secrets/ # Any directory containing sensitive information
+.secrets/ # Any directory containing sensitive informationnode_modules/
+.env.local
+.env.*.local
+.venv/
+venv/
+__pycache__/
+.dart_tool/
+.claude/settings.local.json
+%TEMP%/
+.DS_Store
